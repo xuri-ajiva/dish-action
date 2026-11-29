@@ -67741,5 +67741,230 @@
     "AllergensAndAdditives": 16875584,
     "Location": "Mensa",
     "Price": 4.30
+  },
+  {
+    "Hash": "0af43ab8-4350-52f9-443f-c2e16ad38254",
+    "Name": "Hausgemachte Pasta mit Bolognese aus roten Linsen",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777472,
+    "Location": "Mensa",
+    "Price": 2.00
+  },
+  {
+    "Hash": "86f5ff56-6fb4-4b54-a9be-a9ec64fe5682",
+    "Name": "Hausgemachte Schinken-Nudeln mit Ei",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 18972676,
+    "Location": "Mensa",
+    "Price": 2.90
+  },
+  {
+    "Hash": "cb14fbe4-8ec3-a601-372e-729fa401ccc1",
+    "Name": "Pikante Sesamnudeln mit asiatischem Pfannengem\u00FCse",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16778288,
+    "Location": "Mensa",
+    "Price": 3.30
+  },
+  {
+    "Hash": "1eeb6f91-c507-199c-cca6-195ebb66328d",
+    "Name": "Paniertes Schnitzel mit Rahmsauce",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 16793668,
+    "Location": "Mensa",
+    "Price": 4.60
+  },
+  {
+    "Hash": "3ee8fb5d-9b32-35c7-51a0-f41e7c5d1ea3",
+    "Name": "Veganes Pilzragout mit einem Kartoffelkn\u00F6del",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 84248576,
+    "Location": "Mensa",
+    "Price": 4.70
+  },
+  {
+    "Hash": "8fbeb3d8-75a9-e94b-84d7-8c059b35b2a2",
+    "Name": "Linseneintopf mit einem Paar Wiener W\u00FCrstchen",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2197760,
+    "Location": "Mensa",
+    "Price": 3.10
+  },
+  {
+    "Hash": "2ecbf961-9eee-e18a-21ef-9c702b4dd176",
+    "Name": "Gnocchi mit Blattspinat und Tomaten",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777280,
+    "Location": "Mensa",
+    "Price": 2.70
+  },
+  {
+    "Hash": "ff7d6187-6293-18d2-3945-29cffbf2b154",
+    "Name": "Crunchy Chik\u00B4n Burger mit Criss cuts",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 21072388,
+    "Location": "Mensa",
+    "Price": 4.30
+  },
+  {
+    "Hash": "a6fba5f3-7fbe-6aa5-60f2-b327309c840d",
+    "Name": "Frischk\u00E4sek\u00F6fte mit Spinat-Mandel-Reis und scharfem Tomatendip",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 4848616512,
+    "Location": "Mensa",
+    "Price": 2.70
+  },
+  {
+    "Hash": "b8134881-d976-425c-337d-279596f55263",
+    "Name": "Hausgemachte Pasta mit Bolognese aus roten Linsen",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777472,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.00
+  },
+  {
+    "Hash": "90c713f4-6c48-0c0e-95de-6bb7604832da",
+    "Name": "Putenoberkeule mit Rahmsauce dazu Sp\u00E4tzle",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 16793668,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 6.10
+  },
+  {
+    "Hash": "40fb132a-4b4f-9a69-adf0-447a2049db25",
+    "Name": "Hausgemachte Schinken-Nudeln mit Ei",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 18972676,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.90
+  },
+  {
+    "Hash": "c0dfa565-d319-2dbb-5b4d-1142320ce9e0",
+    "Name": "Pikante Sesamnudeln mit asiatischem Pfannengem\u00FCse",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16778288,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.30
+  },
+  {
+    "Hash": "72a5032f-2dc5-794f-2f71-01022c8cedc3",
+    "Name": "Pizza Mozzarella-Pesto",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 4445995076,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.60
+  },
+  {
+    "Hash": "83aab46a-3bc9-6f84-90d1-731c5e3fe8fd",
+    "Name": "Pizza Kebap mit H\u00E4hnchen Kebap und K\u00E4se",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 150995524,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.80
+  },
+  {
+    "Hash": "cd0bc6cc-23d7-75e5-c0ab-2944d1427c37",
+    "Name": "Pizza Salami mit Champignons",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 151093312,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.70
+  },
+  {
+    "Hash": "972a94b8-b7ff-078f-cc51-6fb0fb94d13b",
+    "Name": "Paniertes Schnitzel mit Rahmsauce",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 16793668,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.60
+  },
+  {
+    "Hash": "2667610c-42d4-c18b-9a5d-f50cc480a6a2",
+    "Name": "Veganes Pilzragout mit einem Kartoffelkn\u00F6del",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 84248576,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.70
+  },
+  {
+    "Hash": "bdef2fab-ab23-0654-246b-91ec64aac96c",
+    "Name": "Hatuns veganer Lahmacun mit Sonnenblumenhack, Paprika, Tomate und Gurke",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 150994944,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.50
+  },
+  {
+    "Hash": "e6eaeef6-df81-6790-8f69-20ee1833762f",
+    "Name": "Linseneintopf mit einem Paar Wiener W\u00FCrstchen",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2197760,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.10
+  },
+  {
+    "Hash": "18047c03-46b2-6dec-cc82-7a8bb4cb642a",
+    "Name": "Hatuns Lahmacun mit Rinderhack, Paprika, Tomate und Gurke",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 150994944,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.90
+  },
+  {
+    "Hash": "be25fd3a-28b5-406c-d8cc-8d69524405ee",
+    "Name": "Gnocchi mit Blattspinat und Tomaten",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777280,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.70
+  },
+  {
+    "Hash": "a5dbff45-c792-fa4e-58cd-806d1e4a8080",
+    "Name": "Crunchy Chik\u00B4n Burger mit Criss cuts",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 21072388,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.30
+  },
+  {
+    "Hash": "bea4766b-3942-ca0d-b405-f31c16016cac",
+    "Name": "Frischk\u00E4sek\u00F6fte mit Spinat-Mandel-Reis und scharfem Tomatendip",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 4848616512,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.70
+  },
+  {
+    "Hash": "e0547751-f466-edf9-7675-0b41aa23a4d4",
+    "Name": "Linsen-Karotten Dal Basmatireis",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 512,
+    "Location": "Mensa",
+    "Price": 2.30
   }
 ]
