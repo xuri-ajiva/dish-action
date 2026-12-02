@@ -67966,5 +67966,86 @@
     "AllergensAndAdditives": 512,
     "Location": "Mensa",
     "Price": 2.30
+  },
+  {
+    "Hash": "29479e3d-e490-4681-e7b5-048d62953fb3",
+    "Name": "Hausgemachte Pasta mit Fischstreifen in Gem\u00FCsesahnesauce",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16777544,
+    "Location": "Mensa",
+    "Price": 3.30
+  },
+  {
+    "Hash": "81bd44cb-a278-900d-0647-431b05af3212",
+    "Name": "S\u00FC\u00DFkartoffelcreme",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 64,
+    "Location": "Mensa",
+    "Price": 0.70
+  },
+  {
+    "Hash": "d515d1b6-b4f8-919a-1f7d-277b1aea670a",
+    "Name": "Pizza Kebap mit H\u00E4hnchen Kebap und K\u00E4se",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 150995524,
+    "Location": "Mensa",
+    "Price": 4.80
+  },
+  {
+    "Hash": "11ca8a56-59fb-57f4-68c8-084e9bf5f18a",
+    "Name": "Pizza Salami mit Champignons",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 184647744,
+    "Location": "Mensa",
+    "Price": 4.70
+  },
+  {
+    "Hash": "22bbd3e6-5925-9c1e-898f-750a07663ee6",
+    "Name": "Burger,  Brioche Bun, S\u00FC\u00DFkartoffel mash, Rindfleisch, \u00C4pfel, Preiselbeeren, Cheddar Pommes frites",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 16794180,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 6.90
+  },
+  {
+    "Hash": "80348dc9-2992-3d00-dc9c-ff0728996178",
+    "Name": "Vegane Pizza Margherita und Tomatensauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 150994944,
+    "Location": "Mensa",
+    "Price": 3.80
+  },
+  {
+    "Hash": "39e58444-f23c-d63f-0c34-11115ae6fd41",
+    "Name": "Pizza kebap und Tomatensauce Kebap Sauce",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 150995524,
+    "Location": "Mensa",
+    "Price": 4.80
+  },
+  {
+    "Hash": "9e7362df-109b-3da6-c1ea-d9de85c9618a",
+    "Name": "Pizza Salami mit Champignons",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 151093312,
+    "Location": "Mensa",
+    "Price": 4.70
+  },
+  {
+    "Hash": "494be938-ee3e-9457-db41-f83b61c84264",
+    "Name": "Cheese Cake Creme mit Erdbeermark",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Mensa",
+    "Price": 1.30
   }
 ]
