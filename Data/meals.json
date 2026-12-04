@@ -68047,5 +68047,68 @@
     "AllergensAndAdditives": 16777284,
     "Location": "Mensa",
     "Price": 1.30
+  },
+  {
+    "Hash": "5dccbdb9-d1d7-e0b5-c214-80a673b330de",
+    "Name": "S\u00FC\u00DFkartoffelsuppe",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 67584,
+    "Location": "Mensa",
+    "Price": 0.70
+  },
+  {
+    "Hash": "b884cf03-65fa-24a6-742b-295d835ece95",
+    "Name": "Cheese Cake Creme mit Heidelbeer Kompott",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Mensa",
+    "Price": 1.30
+  },
+  {
+    "Hash": "8fe61376-5c87-be9a-152f-910e604daaf0",
+    "Name": "Pilzragout mit einem Kartoffelkn\u00F6del",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 84248576,
+    "Location": "Mensa",
+    "Price": 4.70
+  },
+  {
+    "Hash": "514b412c-c4e6-f6f2-3bc7-4aea66f816da",
+    "Name": "Hausgemachter Haferflockebratling mit veganes Sour Cream",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 268435456,
+    "Location": "Mensa",
+    "Price": 2.00
+  },
+  {
+    "Hash": "f72c86e7-c663-9fc0-efde-e66898385902",
+    "Name": "Vier Kartoffelpuffer Apfelmus",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 285278468,
+    "Location": "Mensa",
+    "Price": 3.90
+  },
+  {
+    "Hash": "f8da1318-4201-3357-a36f-9b85dbfa5776",
+    "Name": "Linseneintopf mit ein Paar Wiener W\u00FCrstchen",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2197760,
+    "Location": "Mensa",
+    "Price": 3.10
+  },
+  {
+    "Hash": "e8a4f7be-436c-8d95-9c79-8c5d0f371433",
+    "Name": "Hausgemachter Haferflockebratling mit veganer Sour Cream",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 268435456,
+    "Location": "Mensa",
+    "Price": 2.00
   }
 ]
