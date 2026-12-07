@@ -102555,7 +102555,13 @@
       "623fa58c-ab06-529a-2df2-35c8cf781c19",
       "f7e86495-4e12-f6fc-498f-3f19829cd141",
       "7c2a8ebc-db78-64e3-bc2b-86b9cf695a4f",
-      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c"
+      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c",
+      "93bd0b22-bc08-c6b5-4935-4fdb8dd3f900",
+      "955ff6be-8118-8a68-81f6-37cd3cf6b12e",
+      "03260506-e20c-2358-41de-05eb4e6eee10",
+      "f4a6f5bb-332b-251d-b82d-be6fecc87ad0",
+      "8445bd0e-5f8e-6e65-9a2b-414c71830092",
+      "1bb7c93a-badc-685c-ab5a-e39453c44ff7"
     ]
   },
   {
@@ -102578,7 +102584,23 @@
       "623fa58c-ab06-529a-2df2-35c8cf781c19",
       "f7e86495-4e12-f6fc-498f-3f19829cd141",
       "7c2a8ebc-db78-64e3-bc2b-86b9cf695a4f",
-      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c"
+      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c",
+      "4498e26b-8da0-338b-60ad-b81b1c0bc36d",
+      "df0a8d4a-a268-cd53-3ec5-d40a0d18adb1",
+      "17cd84b6-39b9-3dc9-a181-776b56577472",
+      "15d415fd-4faf-d42c-6a46-494c0abce7f1",
+      "2f565c2d-cfdd-cd2d-a752-950249a967ed",
+      "113d7f82-18a5-f02f-9720-15310bee94ec",
+      "a5c26750-a0cb-1d91-fde4-61060a89d78c",
+      "6e5b2cad-6408-7efb-7987-62585b241f9b",
+      "9ca8cc49-db5a-2083-c98e-0530e37d0b36",
+      "1b0fef58-c059-ac46-1f28-77d4b43e8877",
+      "b8906cb1-385b-3393-0633-999598b2e49f",
+      "960cb02f-276e-3beb-4428-1ccea57b8469",
+      "03260506-e20c-2358-41de-05eb4e6eee10",
+      "939cdb4a-3eed-c035-7252-4b4ab6004fb6",
+      "8445bd0e-5f8e-6e65-9a2b-414c71830092",
+      "1bb7c93a-badc-685c-ab5a-e39453c44ff7"
     ]
   },
   {
@@ -102600,7 +102622,9 @@
       "623fa58c-ab06-529a-2df2-35c8cf781c19",
       "f7e86495-4e12-f6fc-498f-3f19829cd141",
       "7c2a8ebc-db78-64e3-bc2b-86b9cf695a4f",
-      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c"
+      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c",
+      "8445bd0e-5f8e-6e65-9a2b-414c71830092",
+      "1bb7c93a-badc-685c-ab5a-e39453c44ff7"
     ]
   },
   {
@@ -102623,7 +102647,9 @@
       "623fa58c-ab06-529a-2df2-35c8cf781c19",
       "f7e86495-4e12-f6fc-498f-3f19829cd141",
       "7c2a8ebc-db78-64e3-bc2b-86b9cf695a4f",
-      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c"
+      "807d6b24-8d43-72f4-cf04-6e1a8d589a9c",
+      "8445bd0e-5f8e-6e65-9a2b-414c71830092",
+      "1bb7c93a-badc-685c-ab5a-e39453c44ff7"
     ]
   },
   {
@@ -102631,7 +102657,19 @@
     "DayOfWeak": 5,
     "Source": "lichtwiese",
     "SourceName": "Lichtwiese",
-    "Meals": []
+    "Meals": [
+      "cda6c0e3-ef0f-40f7-9df7-c96053228434",
+      "7fc73fd6-de6e-8654-d54c-711b17637d4e",
+      "5074fe1e-6407-0a0d-8ae6-475972302422",
+      "de0779cb-e858-7208-ac82-b9986d336612",
+      "5e6540a6-4cae-635e-94df-ee537aa5ab4b",
+      "c5af6d13-7612-4ab8-f967-ff3519c50c42",
+      "8445bd0e-5f8e-6e65-9a2b-414c71830092",
+      "4fd1d52c-e6a6-d4d0-6b16-182ac9a59263",
+      "eb5f20ae-fa1b-a19d-b6c7-64c84153c683",
+      "0d1c21d3-a94a-52fb-d160-8c7bb4a68c69",
+      "1bb7c93a-badc-685c-ab5a-e39453c44ff7"
+    ]
   },
   {
     "Date": "2026-12-07",
@@ -102667,7 +102705,9 @@
       "ed521705-3c61-92d8-f47a-26e59642b709",
       "4d8b76f3-fc22-ca6a-7dd3-d34e490a1ca2",
       "5ce96335-f40d-c396-d818-e06f932be9a7",
-      "f10d1038-5b0a-6ff3-fe83-f52b19f90fb5"
+      "f10d1038-5b0a-6ff3-fe83-f52b19f90fb5",
+      "90719bcf-8027-977d-98ac-1c627ae91a8a",
+      "936380e6-663e-d8d2-621b-96c8ac9651af"
     ]
   },
   {
@@ -102702,7 +102742,12 @@
       "4d8b76f3-fc22-ca6a-7dd3-d34e490a1ca2",
       "5ce96335-f40d-c396-d818-e06f932be9a7",
       "f10d1038-5b0a-6ff3-fe83-f52b19f90fb5",
-      "1e6c4b20-354a-3132-ef92-bcb7b1865ca4"
+      "1e6c4b20-354a-3132-ef92-bcb7b1865ca4",
+      "b0caf7dc-fbf0-9ada-9fb7-6708c3d871b3",
+      "90719bcf-8027-977d-98ac-1c627ae91a8a",
+      "978a370f-9803-5589-3b71-c8b5e67281bf",
+      "d89dd094-42a2-25e0-8f8d-0a876a981ddb",
+      "67b9b0c1-62c8-e355-9d80-f17bb1e8d9e1"
     ]
   },
   {
@@ -102769,7 +102814,35 @@
     "DayOfWeak": 5,
     "Source": "stadtmitte",
     "SourceName": "Stadtmitte",
-    "Meals": []
+    "Meals": [
+      "39a4d020-c0a4-e1c8-7f26-1bb7df03a650",
+      "2343907d-d96d-d2a8-3ec4-3a052a259e74",
+      "cb2e0be5-f523-68d4-eb72-a53bcbdfeacd",
+      "e8547b46-22e4-dc77-0bfb-152d74d7f18d",
+      "185494a0-b487-9946-801b-9a2827ce7e58",
+      "11d0fee2-a170-9a60-5cf7-b5180df2fbb8",
+      "4dabef48-b378-9b13-0961-cb947695f925",
+      "07276177-bd05-b634-ffa9-3f01aad1a424",
+      "668aa0a8-5794-0583-704b-fbaa45c10aab",
+      "0027d44f-5b62-b3cc-c64a-7c8ef68539e5",
+      "72a5032f-2dc5-794f-2f71-01022c8cedc3",
+      "ea36a9cd-7ddb-2b34-5a24-0b192b0c1f46",
+      "688eda7f-655a-8461-169a-0f4ce540b1e5",
+      "55856cff-ab40-9286-59d7-5a401bf5e0c0",
+      "83aab46a-3bc9-6f84-90d1-731c5e3fe8fd",
+      "cd0bc6cc-23d7-75e5-c0ab-2944d1427c37",
+      "944078cb-3457-452c-f668-26ec2b19cc9c",
+      "8cef45e6-45a0-deed-35fe-517dfde32fea",
+      "87f4b3a4-3fba-973b-ec20-d46083c1c1c1",
+      "75a167e8-adca-effb-6ce9-2f2e53cad1b1",
+      "915ea0d0-d281-481e-27f9-078c93c04c68",
+      "ef5d8aae-58e7-0fe7-5902-103fabecf457",
+      "ed521705-3c61-92d8-f47a-26e59642b709",
+      "4d8b76f3-fc22-ca6a-7dd3-d34e490a1ca2",
+      "5ce96335-f40d-c396-d818-e06f932be9a7",
+      "2203346d-fe7b-436e-f770-d721a8741bf6",
+      "f10d1038-5b0a-6ff3-fe83-f52b19f90fb5"
+    ]
   },
   {
     "Date": "2026-12-07",
@@ -102826,7 +102899,10 @@
       "a5c26750-a0cb-1d91-fde4-61060a89d78c",
       "15d415fd-4faf-d42c-6a46-494c0abce7f1",
       "960cb02f-276e-3beb-4428-1ccea57b8469",
-      "939cdb4a-3eed-c035-7252-4b4ab6004fb6"
+      "939cdb4a-3eed-c035-7252-4b4ab6004fb6",
+      "3811e078-5994-c66a-b94e-7a5e1d691983",
+      "6915de0f-3f92-e626-7b15-3b82c25a0dee",
+      "eb24f534-80e2-657e-a239-942bac84d157"
     ]
   },
   {
@@ -102847,7 +102923,13 @@
       "73a57beb-c2ea-1127-0dd9-498b5d94736a",
       "15d415fd-4faf-d42c-6a46-494c0abce7f1",
       "a5c26750-a0cb-1d91-fde4-61060a89d78c",
-      "ee6db828-c595-494e-4066-0c282376191d"
+      "ee6db828-c595-494e-4066-0c282376191d",
+      "f7b16a64-5cfb-113b-bfc8-614d5cc6e1a8",
+      "2f565c2d-cfdd-cd2d-a752-950249a967ed",
+      "6a3dcf75-5819-223f-4f50-9ddc69fc8964",
+      "badf52b7-afd5-2f4e-4eb7-eb272674b38a",
+      "960cb02f-276e-3beb-4428-1ccea57b8469",
+      "939cdb4a-3eed-c035-7252-4b4ab6004fb6"
     ]
   },
   {
@@ -102895,7 +102977,21 @@
     "DayOfWeak": 5,
     "Source": "dieburg",
     "SourceName": "Dieburg",
-    "Meals": []
+    "Meals": [
+      "cda6c0e3-ef0f-40f7-9df7-c96053228434",
+      "0c4ecf4c-36f7-645f-442f-5dba9080b17d",
+      "2fb9cdee-d699-00aa-b37b-026369274fac",
+      "8d5aecf5-f110-733a-e635-044d9196ac26",
+      "5074fe1e-6407-0a0d-8ae6-475972302422",
+      "26a84ad2-f9b9-3dcd-a093-7f16865d3db4",
+      "93e75d4e-d1fc-ac2b-bb0e-6db6a128aa35",
+      "de0779cb-e858-7208-ac82-b9986d336612",
+      "ec757799-fa7a-24bd-81da-d625c5311597",
+      "2ab1945e-4faa-b457-55b1-6b958614c848",
+      "15d415fd-4faf-d42c-6a46-494c0abce7f1",
+      "a5c26750-a0cb-1d91-fde4-61060a89d78c",
+      "eb5f20ae-fa1b-a19d-b6c7-64c84153c683"
+    ]
   },
   {
     "Date": "2026-12-07",
@@ -102939,7 +103035,13 @@
       "b8906cb1-385b-3393-0633-999598b2e49f",
       "4fd1d52c-e6a6-d4d0-6b16-182ac9a59263",
       "0d1c21d3-a94a-52fb-d160-8c7bb4a68c69",
-      "ee6db828-c595-494e-4066-0c282376191d"
+      "ee6db828-c595-494e-4066-0c282376191d",
+      "47a14588-7388-29c8-6c33-7b05bff7542d",
+      "6a3dcf75-5819-223f-4f50-9ddc69fc8964",
+      "db6cb4c9-d061-7a43-0939-190f5401a4d4",
+      "614ea140-494a-8340-8691-49741f9a2c2e",
+      "9d086fb2-4d8a-1939-22ab-db11f2130379",
+      "2775dafb-5005-6cb2-eee4-7d10f5d32367"
     ]
   },
   {
@@ -102986,6 +103088,19 @@
     "DayOfWeak": 5,
     "Source": "schoefferstrasse",
     "SourceName": "Sch\u00F6fferstra\u00DFe",
-    "Meals": []
+    "Meals": [
+      "f58948e4-c287-c9ba-2b24-1ac9bc8f2c6d",
+      "7fc73fd6-de6e-8654-d54c-711b17637d4e",
+      "5074fe1e-6407-0a0d-8ae6-475972302422",
+      "de0779cb-e858-7208-ac82-b9986d336612",
+      "5e6540a6-4cae-635e-94df-ee537aa5ab4b",
+      "2f565c2d-cfdd-cd2d-a752-950249a967ed",
+      "a5c26750-a0cb-1d91-fde4-61060a89d78c",
+      "15d415fd-4faf-d42c-6a46-494c0abce7f1",
+      "b8906cb1-385b-3393-0633-999598b2e49f",
+      "4fd1d52c-e6a6-d4d0-6b16-182ac9a59263",
+      "eb5f20ae-fa1b-a19d-b6c7-64c84153c683",
+      "0d1c21d3-a94a-52fb-d160-8c7bb4a68c69"
+    ]
   }
 ]

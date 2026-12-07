@@ -68299,5 +68299,77 @@
     "AllergensAndAdditives": 2195712,
     "Location": "Mensa",
     "Price": 4.60
+  },
+  {
+    "Hash": "cda6c0e3-ef0f-40f7-9df7-c96053228434",
+    "Name": "Mohn-Schupfnudeln m. Zwetschgenr\u00F6ster u. vegane Vanillesauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777216,
+    "Location": "Mensa",
+    "Price": 3.90
+  },
+  {
+    "Hash": "de0779cb-e858-7208-ac82-b9986d336612",
+    "Name": "Gebackener Seelachs mit Sauce tatare",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 151063372,
+    "Location": "Mensa",
+    "Price": 3.40
+  },
+  {
+    "Hash": "eb5f20ae-fa1b-a19d-b6c7-64c84153c683",
+    "Name": "Gebackener Seelachs mit Zitrone",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16777224,
+    "Location": "Mensa",
+    "Price": 3.00
+  },
+  {
+    "Hash": "90719bcf-8027-977d-98ac-1c627ae91a8a",
+    "Name": "Paniertes Putenschnitzel mit einer Zitronenecke",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 16777216,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.80
+  },
+  {
+    "Hash": "39a4d020-c0a4-e1c8-7f26-1bb7df03a650",
+    "Name": "Mohn-Schupfnudeln m. Zwetschgenr\u00F6ster u. vegane Vanillesauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777216,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.90
+  },
+  {
+    "Hash": "688eda7f-655a-8461-169a-0f4ce540b1e5",
+    "Name": "Gebackener Seelachs mit Sauce tatare",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 151063372,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.40
+  },
+  {
+    "Hash": "2203346d-fe7b-436e-f770-d721a8741bf6",
+    "Name": "Gebackener Seelachs mit Zitrone",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16777224,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.00
+  },
+  {
+    "Hash": "f58948e4-c287-c9ba-2b24-1ac9bc8f2c6d",
+    "Name": "Schupfnudeln mit Apfelmus, Zimt und Zucker",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16842752,
+    "Location": "Mensa",
+    "Price": 2.90
   }
 ]
