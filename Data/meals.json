@@ -68371,5 +68371,104 @@
     "AllergensAndAdditives": 16842752,
     "Location": "Mensa",
     "Price": 2.90
+  },
+  {
+    "Hash": "026aa9e6-2035-2014-4b5e-f311a3391836",
+    "Name": "Gem\u00FCsecreme",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777312,
+    "Location": "Mensa",
+    "Price": 0.70
+  },
+  {
+    "Hash": "2d5aade6-6d20-21e1-0a73-2c8c37413151",
+    "Name": "Erbseneintopf dazu Rindswurst",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 2195712,
+    "Location": "Mensa",
+    "Price": 4.60
+  },
+  {
+    "Hash": "92c79743-9f48-6179-6273-54172e9c5084",
+    "Name": "Mandarinen-Schmand-Schnitte",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Mensa",
+    "Price": 0.90
+  },
+  {
+    "Hash": "d9c161cb-d2a4-e030-d4de-598221dc9e3e",
+    "Name": "Weihnachtsburger vegan Brioche, Plant-based Patty, Rotkraut, Apfel-Zwiebelmarmelade dazu Criss cuts",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 285297152,
+    "Location": "Mensa",
+    "Price": 5.30
+  },
+  {
+    "Hash": "5d96bd03-b75d-7808-69d8-f176470a00cf",
+    "Name": "Weihnachtsburger Brioche, Rindfleisch, Rotkraut, Brie, Apfel-Zwiebelmarmelade dazu Criss cuts",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 16861760,
+    "Location": "Mensa",
+    "Price": 6.90
+  },
+  {
+    "Hash": "304775c1-07b0-db25-5a12-8419357eb4ea",
+    "Name": "Erbseneintopf dazu Rindswurst",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 2195712,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.60
+  },
+  {
+    "Hash": "e525fe96-690f-2017-0c3d-ca0115fe2dbf",
+    "Name": "Gem\u00FCsereis",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 536871232,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 1.20
+  },
+  {
+    "Hash": "74d8671a-130c-9f0d-fd2d-1d3c11d3e858",
+    "Name": "Weihnachtsburger vegan Brioche, Plant-based Patty, Rotkraut, Apfel-Zwiebelmarmelade dazu Criss cuts",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 285297152,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 5.30
+  },
+  {
+    "Hash": "17f1762b-26db-e967-830f-a46e1adeb8c8",
+    "Name": "Weihnachtsburger Brioche, Rindfleisch, Rotkraut, Brie, Apfel-Zwiebelmarmelade dazu Criss cuts",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 16861760,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 6.90
+  },
+  {
+    "Hash": "c8969c6d-8acd-cac1-638f-4f57a106ed62",
+    "Name": "Erbseneintopf mit ein Paar Wiener W\u00FCrstchen",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2195712,
+    "Location": "Mensa",
+    "Price": 2.80
+  },
+  {
+    "Hash": "abd13207-cb73-153f-fd00-c17c8fbe7e26",
+    "Name": "Schokoladen-Lebkuchenpudding",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 96,
+    "Location": "Mensa",
+    "Price": 1.00
   }
 ]
