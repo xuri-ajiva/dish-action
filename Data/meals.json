@@ -68470,5 +68470,239 @@
     "AllergensAndAdditives": 96,
     "Location": "Mensa",
     "Price": 1.00
+  },
+  {
+    "Hash": "8bd6c4b5-1777-9615-a3c8-ed33b755b4c0",
+    "Name": "Pfeffergeschnetzeltes aus Soja mit Paprika, Champignons und Kroketten",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16842784,
+    "Location": "Mensa",
+    "Price": 3.00
+  },
+  {
+    "Hash": "3eaab580-e359-d746-c3f6-570aa42f4fe6",
+    "Name": "Hausgemachte Pasta mit Oreganosauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777216,
+    "Location": "Mensa",
+    "Price": 2.00
+  },
+  {
+    "Hash": "af159d4b-6043-2874-97c1-64bf7328e625",
+    "Name": "Wildbratwurst auf Sauerkraut mit Bratenjus",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2378240,
+    "Location": "Mensa",
+    "Price": 4.70
+  },
+  {
+    "Hash": "01f5325d-20d9-c7d1-8f62-08ac9f1cf5da",
+    "Name": "Wei\u00DFkohlcurry mit Kichererbsen und roten Linsen",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 0,
+    "Location": "Mensa",
+    "Price": 2.10
+  },
+  {
+    "Hash": "4b3d499c-3022-ed7e-91c1-9324302eddc1",
+    "Name": "Spinatkn\u00F6del mit K\u00E4sesauce",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Mensa",
+    "Price": 4.40
+  },
+  {
+    "Hash": "7f6b7a8b-08fb-3b43-fea8-f2af60b6f58b",
+    "Name": "Paniertes Schnitzel mit Champignonrahmsauce",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 17057860,
+    "Location": "Mensa",
+    "Price": 5.20
+  },
+  {
+    "Hash": "abacc25f-6054-f01a-7da4-6a18bfc0a28f",
+    "Name": "Mexikanischer Bohneneintopf dazu Feuerwurst",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 98560,
+    "Location": "Mensa",
+    "Price": 5.10
+  },
+  {
+    "Hash": "bdf12159-8dd1-0d3f-d228-b95b19d74613",
+    "Name": "Dinkelreisrisotto mit Zucchini, Lauch, Karotten, Erbsen und K\u00E4se",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 33554752,
+    "Location": "Mensa",
+    "Price": 2.10
+  },
+  {
+    "Hash": "a66ce242-36e0-25c4-3cef-bb2b242b9863",
+    "Name": "Putenoberkeule mit Rahmsauce dazu Sp\u00E4tzle",
+    "Image": "042475e6-cb5d-71a7-ea68-87cfdcc92c92",
+    "Category": 4,
+    "AllergensAndAdditives": 16793668,
+    "Location": "Mensa",
+    "Price": 6.10
+  },
+  {
+    "Hash": "cd36676a-8829-cc5b-7d96-1aaff6649bdf",
+    "Name": "Fischst\u00E4bchen mit Remouladensauce",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16845388,
+    "Location": "Mensa",
+    "Price": 4.00
+  },
+  {
+    "Hash": "b32748f5-c5a2-91d9-8b43-ff7559342c8b",
+    "Name": "Fischst\u00E4bchen mit Zitrone",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16777224,
+    "Location": "Mensa",
+    "Price": 3.50
+  },
+  {
+    "Hash": "48e9b78d-a1e3-ff9e-cc9d-1d85b64aee15",
+    "Name": "Pfeffergeschnetzeltes aus Soja mit Paprika, Champignons und Kroketten",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16842784,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.00
+  },
+  {
+    "Hash": "0fbb2cbc-4951-e3f5-56c3-f5f9fc16fbee",
+    "Name": "Hausgemachte Pasta mit Oreganosauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16777216,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.00
+  },
+  {
+    "Hash": "5866cf06-fea3-08e3-3114-1aab1afe9937",
+    "Name": "Wildbratwurst auf Sauerkraut mit Bratenjus",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 2378240,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.70
+  },
+  {
+    "Hash": "8982d4e0-9176-9b53-8ddb-59983262f72d",
+    "Name": "Schokopudding mit Pflaumenkompott           im Glas",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 32,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 1.30
+  },
+  {
+    "Hash": "4d395167-cf05-7e3a-31ed-e151a14ff884",
+    "Name": "Wei\u00DFkohlcurry mit Kichererbsen und roten Linsen",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 0,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.10
+  },
+  {
+    "Hash": "2d2966cf-6212-edf5-6bcc-29d86e07da8d",
+    "Name": "Spinatkn\u00F6del mit K\u00E4sesauce",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.40
+  },
+  {
+    "Hash": "9fce7672-4dee-a139-a17f-395ea213aba9",
+    "Name": "Paniertes Schnitzel mit Champignonrahmsauce",
+    "Image": "a0832771-f6c8-976e-02ee-7b94487f4b1b",
+    "Category": 5,
+    "AllergensAndAdditives": 17057860,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 5.20
+  },
+  {
+    "Hash": "77318dfd-30d6-6bed-1117-b72b361e8f6a",
+    "Name": "Hausgemachte Lasagne mit Sonnenblumenbolognese",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777540,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.10
+  },
+  {
+    "Hash": "64d6d86e-cd98-5a78-7747-89d260da951c",
+    "Name": "Mexikanischer Bohneneintopf dazu Feuerwurst",
+    "Image": "cd91209f-5aa9-9568-a082-ba3f6ff0ef28",
+    "Category": 6,
+    "AllergensAndAdditives": 98560,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 5.10
+  },
+  {
+    "Hash": "f595045a-3a13-a606-7dbc-27f3f35d6677",
+    "Name": "Dinkelreisrisotto mit Zucchini, Lauch, Karotten, Erbsen und K\u00E4se",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 33554752,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.10
+  },
+  {
+    "Hash": "275ddfb4-cea3-6994-82fb-192e408b5d39",
+    "Name": "Germkn\u00F6del mit Bratapfelf\u00FCllung dazu vegane Vanillesauce",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16875520,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 2.60
+  },
+  {
+    "Hash": "7e2fdd8a-fd4a-362d-dbb6-9b24a292e3c2",
+    "Name": "Fischst\u00E4bchen mit Remouladensauce",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16845388,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 4.00
+  },
+  {
+    "Hash": "387dd8d2-a05e-e6cc-5311-3dcdfbc77640",
+    "Name": "Fischst\u00E4bchen mit Zitrone",
+    "Image": "7907cf17-69dc-4cae-d093-06bf0502a117",
+    "Category": 10,
+    "AllergensAndAdditives": 16777224,
+    "Location": "Otto-Berndt-Halle",
+    "Price": 3.50
+  },
+  {
+    "Hash": "ebbec1ac-d3e7-3a0f-8e03-59f68a39d70f",
+    "Name": "Gebratene Udon Nudeln",
+    "Image": "4d37a974-aa03-c7ee-3d14-672413465dc1",
+    "Category": 2,
+    "AllergensAndAdditives": 16811040,
+    "Location": "Mensa",
+    "Price": 3.90
+  },
+  {
+    "Hash": "a37d6728-ee8a-188c-fb8d-a65c5fd205e1",
+    "Name": "Hausgemachte Lasagne \u0027Florentin\u0027 mit Spinat und Tomaten",
+    "Image": "73e64dda-10ee-95df-98c5-ba6662708da8",
+    "Category": 3,
+    "AllergensAndAdditives": 16777284,
+    "Location": "Mensa",
+    "Price": 3.60
   }
 ]
